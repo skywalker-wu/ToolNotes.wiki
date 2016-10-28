@@ -1,7 +1,6 @@
 [Common WinDbg Commands](http://windbg.info/doc/1-common-cmds.html)
 
-## Windbg Command
-
+## Useful Command for copy
     !dumpheap -type [type]
     !gcroot [Address]
     !DumpObj /d [Address]
@@ -10,8 +9,8 @@
     !clrstack
     ~*e!clrstack
     ~ns
+    .sympath
+    .sympathy+
 
-* Symbols
-    .sympath path1;path2;...
 
 
