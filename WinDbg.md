@@ -5,6 +5,7 @@
     !dumpheap -type [type]
     !gcroot [Address]
     !DumpObj /d [Address]
+    !dumpheap -stat 
     !clrstack
     !runaway
     ~*e!clrstack
