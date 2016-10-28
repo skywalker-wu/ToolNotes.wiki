@@ -11,6 +11,6 @@
     ~ns
     .sympath
     .sympathy+
-
+    .cls
 
 
