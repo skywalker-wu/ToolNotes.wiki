@@ -8,3 +8,4 @@
     !clrstack
     ~*e!clrstack
     ~ns
+    .sympath path1;path2;...
