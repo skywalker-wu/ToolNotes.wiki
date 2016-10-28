@@ -7,7 +7,6 @@
     !DumpObj /d [Address]
     !clrstack
     !runaway
-    !clrstack
     ~*e!clrstack
     ~ns
     .sympath
