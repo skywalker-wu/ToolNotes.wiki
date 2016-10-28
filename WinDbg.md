@@ -1,5 +1,5 @@
 **Reference**
-* [Common WinDbg Commands](h* ttp://windbg.info/doc/1-common-cmds.html)
+* [Common WinDbg Commands](http://windbg.info/doc/1-common-cmds.html)
 
 ## Useful Command for copy
     !dumpheap -type [type]
