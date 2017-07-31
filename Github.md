@@ -3,7 +3,8 @@
 
 ### Undo
     git reset --hard HEAD
-    git reset HEAD file.txt
+    git reset HEAD file.txt (Unstage)
+    git checkout -- file.txt (Undo)
 
 ### Current changes
     git status
