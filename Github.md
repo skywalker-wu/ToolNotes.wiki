@@ -14,4 +14,4 @@
     git checkout local_branch
 
 ### Create remote branch
-    git push -u origin \<local-branch\>:\<remote-branch\>
+    git push -u origin <local-branch>:<remote-branch>
